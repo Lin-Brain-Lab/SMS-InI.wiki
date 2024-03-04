@@ -20,7 +20,7 @@ The desired phase encoding scheme can be selected on the special card, and throu
 
 ***
 
-## **3. Protocol**
+## **4. Protocol**
 
 ***
 
