@@ -20,7 +20,11 @@ The desired phase encoding scheme can be selected on the special card, and throu
 
 ***
 
-## **4. References**
+## **3. Protocol**
+
+***
+
+## **5. References**
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5717110/
 
 ***
