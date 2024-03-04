@@ -11,8 +11,9 @@ The aim of this page is to demonstrate how to use SMS-InI pulse sequence with ei
 
 ***
 
-## **3. Phase ecnoding scheme**
+## **3. Phase encoding scheme**
 
+The desired phase encoding scheme can be selected on the special card, and through the 
 ![Untitled 002](https://github.com/Lin-Brain-Lab/SMS-InI/assets/152513951/570de34e-3ea5-4ddb-97cc-cfb10b29a759)
 
 ***
