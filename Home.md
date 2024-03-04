@@ -1,7 +1,7 @@
-# **EPI distortion correction using the blip down and up data**
+# **SMS-InI pulse sequence**
 
 ## **1. Introduction**
-The aim of this page is to demonstrate how to use blip down and blip up image pairs to perform distortion correction of fMRI images using the available FSL tools, including _topup_, and _applytopup_. 
+The aim of this page is to demonstrate how to use SMS-InI pulse sequence with either blip down or blip up phase encoding scheme. 
 
 ***
 
