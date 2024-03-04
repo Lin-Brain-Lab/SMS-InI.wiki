@@ -1,7 +1,7 @@
 # **SMS-InI pulse sequence**
 
 ## **1. Introduction**
-The simultaneous multi-slice inverse imaging (SMS-InI) integrates the state-of-the-art blipped-CAIPI-EPI and SER in image acquisition and regularized reconstruction in order to achieve high spatiotemporal resolution with high computational efficiency. The aim of this page is to demonstrate how to use SMS-InI pulse sequence with either blip down or blip up phase encoding scheme. 
+The simultaneous multi-slice inverse imaging (SMS-InI) integrates the state-of-the-art blipped-CAIPI-EPI and simultaneous echo refocusing (SER) in image acquisition and regularized reconstruction in order to achieve high spatiotemporal resolution with high computational efficiency. The aim of this page is to demonstrate how to use SMS-InI pulse sequence with either blip down or blip up phase encoding scheme. 
 
 ***
 
