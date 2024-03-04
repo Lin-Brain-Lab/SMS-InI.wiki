@@ -6,6 +6,7 @@ The aim of this page is to demonstrate how to use SMS-InI pulse sequence with ei
 ***
 
 ## **2. SMS-InI timing diagram**
+Timing diagram of the pulse sequence has been shown for the blip down phase encoding scheme in the following figure.
 
 ![Untitled 001](https://github.com/Lin-Brain-Lab/SMS-InI/assets/152513951/e09bda93-2b3c-4fd4-b1d2-331e7e1c5c04)
 
