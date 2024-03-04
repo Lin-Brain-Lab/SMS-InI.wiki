@@ -21,7 +21,7 @@ The desired phase encoding scheme can be selected on the special card, and throu
 ***
 
 ## **4. Measurement**
-For the successful offline reconstruction  both a "reference scan" and "accelerated scans" are required. Reference scan is performed while the "Reference scan" check box is selected on the special card. While the same slice prescription is required for both scans, the reference scan can be performed with a limited number of bold measurements. 
+For the offline reconstruction to be successful,  both a "reference scan" and "accelerated scans" are required. The reference scan is performed while the "Reference scan" check box is selected on the special card. While the same slice prescription is essential for both scans, the reference scan can be performed with a limited number of bold measurements. Other imaging parameters are the same for both scans.
 
 Protocols can be found at the end of this page.
 
