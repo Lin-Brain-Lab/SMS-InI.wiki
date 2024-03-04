@@ -20,7 +20,8 @@ The desired phase encoding scheme can be selected on the special card, and throu
 
 ***
 
-## **4. Protocol**
+## **4. Measurement**
+For the successful offline reconstruction  both a "reference scan" and "accelerated scans" are required. 
 
 ***
 
