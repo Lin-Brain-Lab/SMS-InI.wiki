@@ -12,7 +12,7 @@ In this method, there are two different options available for phase encoding: bl
 
 ***
 
-## **3. Phase encoding **
+## **3. Phase encoding**
 
 The most recent version of the pulse sequence provides the option of two different phase encoding schemes, blip down and blip up. The desired phase encoding scheme can be selected through the "PE direction" drop down menu on the UI special card, as shown on following figure, where, "Standard" stands for the blip down, and "Inverted" stands for the blip up phase encoding schemes. 
   
