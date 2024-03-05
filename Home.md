@@ -5,7 +5,7 @@ The simultaneous multi-slice inverse imaging (SMS-InI) integrates the state-of-t
 
 ***
 
-## **2. SMS-InI timing diagram**
+## **2. Timing diagram**
 The timing diagram of the pulse sequence is illustrated for the blip down phase encoding scheme in the following figure.
 
 ![Untitled 001](https://github.com/Lin-Brain-Lab/SMS-InI/assets/152513951/e09bda93-2b3c-4fd4-b1d2-331e7e1c5c04)
@@ -14,7 +14,7 @@ The timing diagram of the pulse sequence is illustrated for the blip down phase 
 
 ## **3. Phase encoding scheme**
 
-The desired phase encoding scheme can be selected on the special card, through the PE direction drop down menu, as shown on following figure. Here, "Standard" stands for the blip down, and "Inverted" stands for the blip up phase encoding schemes. 
+The pulse sequence has been modified such that the user can select either blip down or blip down phase encoding scheme. This can be accomplished through the PE direction drop down menu on the UI special card, as shown on following figure, where, "Standard" stands for the blip down, and "Inverted" stands for the blip up phase encoding schemes. 
   
 ![Untitled 002](https://github.com/Lin-Brain-Lab/SMS-InI/assets/152513951/570de34e-3ea5-4ddb-97cc-cfb10b29a759)
 
