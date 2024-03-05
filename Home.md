@@ -14,7 +14,7 @@ The timing diagram of the pulse sequence is illustrated for the blip down phase 
 
 ## **3. Phase encoding scheme**
 
-The most recent version of the pulse sequence gives the user the option of phase encoding through either blip down or blip up phase encoding gradients. The desired phase encoding scheme can be selected through the "PE direction" drop down menu on the UI special card, as shown on following figure, where, "Standard" stands for the blip down, and "Inverted" stands for the blip up phase encoding schemes. 
+The most recent version of the pulse sequence provides the option of two different phase encoding schemes, blip down and blip up. The desired phase encoding scheme can be selected through the "PE direction" drop down menu on the UI special card, as shown on following figure, where, "Standard" stands for the blip down, and "Inverted" stands for the blip up phase encoding schemes. 
   
 ![Untitled 002](https://github.com/Lin-Brain-Lab/SMS-InI/assets/152513951/570de34e-3ea5-4ddb-97cc-cfb10b29a759)
 
