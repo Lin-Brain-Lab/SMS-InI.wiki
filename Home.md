@@ -6,7 +6,7 @@ The simultaneous multi-slice inverse imaging (SMS-InI) integrates the state-of-t
 ***
 
 ## **2. Timing diagram**
-In this method, there are two different options available for phase encoding: blip down and blip up, and for the k-space sampling, a linear trajectory is employed. There are also 2 slice selective radio-frequency excitation pulses implemented for a multi-slice data acquisition. The timing diagram of the pulse sequence is shown for blip down phase encoding scheme:
+In this method, there are two different options available for phase encoding: blip down and blip up, and the k-space sampling is accomplished through a linear trajectory (i.e. either top-bottom or bottom-top depending on the phase encoding scheme selected). There are also 2 slice selective radio-frequency excitation pulses implemented for a multi-slice data acquisition. The timing diagram of the pulse sequence is shown for blip down phase encoding scheme:
 
 ![Untitled 001](https://github.com/Lin-Brain-Lab/SMS-InI/assets/152513951/e09bda93-2b3c-4fd4-b1d2-331e7e1c5c04)
 
