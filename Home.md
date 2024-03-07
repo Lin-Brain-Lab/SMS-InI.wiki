@@ -34,6 +34,8 @@ Suggested protocols can be found in section 6.
 
 ## **6. Protocols**
 
-[MBSIREPI_AA (acc_Standard).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527802/MBSIREPI_AA.acc_Standard.pdf)
+[MBSIREPI (ref_blip down).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527807/MBSIREPI.ref_blip.down.pdf)
+[MBSIREPI(acc_blip down).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527809/MBSIREPI.acc_blip.down.pdf)
+
 
 ***
