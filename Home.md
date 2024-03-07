@@ -34,9 +34,9 @@ Suggested protocols for both scans can be found in section 6.
 
 ## **6. Protocols**
 
-1. Reference scan with blip down PE: [MBSIREPI (ref_blip down).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527807/MBSIREPI.ref_blip.down.pdf)
+1. Reference scan: [MBSIREPI (ref_blip down).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527807/MBSIREPI.ref_blip.down.pdf)
 
-2. Accelerated scan with blip down PE: [MBSIREPI(acc_blip down).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527809/MBSIREPI.acc_blip.down.pdf)
+2. Accelerated scan: [MBSIREPI(acc_blip down).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527809/MBSIREPI.acc_blip.down.pdf)
 
 
 ***
