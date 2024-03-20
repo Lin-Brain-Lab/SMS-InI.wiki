@@ -35,7 +35,7 @@ Suggested protocols for both scans can be found in section 5.
 
 ***
 
-## **6. Source codes**
+## **6. Source code**
 
 The pulse sequence source code can be requested [here](https://drive.google.com/file/d/1ZZAboLUxgx08nestayNM1wEnRBIQOZKy/view?usp=sharing).
 
