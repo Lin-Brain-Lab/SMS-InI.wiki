@@ -23,16 +23,11 @@ The most recent version of the pulse sequence provides the option of two differe
 ## **4. Data acquisition**
 The offline reconstruction requires  both a "reference scan" and "accelerated scans". The reference scan can be performed by selecting the "Reference Scan" check box on the UI special card. While the same slice prescription is essential for both scans, the reference scan can be acquired for smaller number of bold measurements. Other imaging parameters are the same for both scans.
 
-Suggested protocols for both scans can be found in section 6.
+Suggested protocols for both scans can be found in section 5.
 
 ***
 
-## **5. References**
-1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5717110/
-
-***
-
-## **6. Protocols**
+## **5. Protocols**
 
 1. Reference scan: [MBSIREPI (ref_blip down).pdf](https://github.com/Lin-Brain-Lab/SMS-InI/files/14527807/MBSIREPI.ref_blip.down.pdf)
 
@@ -40,5 +35,11 @@ Suggested protocols for both scans can be found in section 6.
 
 ***
 
-## **7. Source codes**
+## **6. Source codes**
 
+***
+
+## **7. References**
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5717110/
+
+***
