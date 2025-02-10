@@ -42,6 +42,15 @@ The pulse sequence source code can be requested [here](https://drive.google.com/
 ***
 
 ## **7. References**
-1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5717110/
+
+Method of SMS-INI: 
+
+- [Simultaneous multi-slice inverse imaging (SMS-InI)](https://pubmed.ncbi.nlm.nih.gov/29208906/). 
+
+Applications of SMS-InI for concurrent EEG-MRI:
+
+- [Concurrent electrophysiological and hemodynamic measurements of evoked neural oscillations in human visual cortex using sparsely interleaved fast fMRI and EEG ](https://pubmed.ncbi.nlm.nih.gov/32389729/).
+  
+- [Ballistocardiogram suppression in concurrent EEG-MRI by dynamic modeling of heartbeats](https://pubmed.ncbi.nlm.nih.gov/35695703/)
 
 ***
