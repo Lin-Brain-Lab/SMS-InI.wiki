@@ -41,7 +41,14 @@ The pulse sequence source code can be requested [here](https://drive.google.com/
 
 ***
 
-## **7. References**
+## **7. Installation**
+
+Copy the so and dll files to %CustomerSeq% and the sequence will be visible in DotCockpit.
+
+Create protocol from DotCockpit by dragging the sequence from Default.
+
+
+## **8. References**
 
 Method of SMS-INI: 
 
